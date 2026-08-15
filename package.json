@@ -1,0 +1,26 @@
+{
+  "name": "dsh-turn-notify",
+  "version": "1.0.0",
+  "description": "DSH plugin: Windows toast notification when an agent turn completes; click the toast to jump back into that session in the Web UI.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "toast",
+    "notification",
+    "windows"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
